@@ -1,0 +1,95 @@
+---
+title: "If AI solves science, should it win the Nobel Prize?"
+author:
+  - name: Ahmad Tirmidzi
+    affiliation: "Prof. Matthias Arenz Group, University of Bern"
+date: 2026-12-02
+description: "What scientific credit means when AI contributes to discovery, and how recognition relates to authorship, accountability, and the Nobel Prize."
+image: ../assets/figures/if-ai-solves-science/ai-nobel-prize.png
+image-alt: "Screenshot of a Nature article asking whether AI will ever win its own Nobel Prize"
+---
+
+![Will AI ever win its own Nobel? [@ahart2025nobel].](../assets/figures/if-ai-solves-science/ai-nobel-prize.png){fig-alt="Screenshot of Jenna Ahart's Nature article titled Will AI ever win its own Nobel? Some predict a prize-worthy science discovery soon" width="100%" fig-align="center"}
+
+In 2021, Hiroaki Kitano published an ambitious proposal titled [*Nobel Turing Challenge: Creating the Engine for Scientific Discovery*](https://doi.org/10.1038/s41540-021-00189-3) [@kitano2021nobel]. The challenge aims to develop highly autonomous AI scientists capable of making groundbreaking scientific discoveries worthy of Nobel Prize recognition by 2050.
+
+Interestingly, Kitano explained that winning the Nobel Prize is a symbolic target rather than the ultimate objective. The real ambition is to create AI systems capable of independently generating hypotheses, conducting research, and making significant scientific discoveries.
+
+Four years later, in October 2025, *Nature* published an article titled [*Will AI ever win its own Nobel? Some predict a prize-worthy science discovery soon*](https://www.nature.com/articles/d41586-025-03223-0) [@ahart2025nobel]. The article explored how close we might be to developing autonomous AI scientists, with some researchers predicting that Nobel-worthy discoveries could emerge much sooner than expected.
+
+But let us imagine that an AI system independently formulates a scientific question, designs experiments, analyzes the results, and makes a discovery that changes our understanding of nature. **Who should receive the Nobel Prize? The AI, its developers, or the scientists who operate it?**
+
+Perhaps, before answering that question, we should first ask what scientific credit actually means.
+
+## What does scientific credit mean?
+
+In science, we recognize contributions in different ways. We acknowledge people who provide assistance, cite researchers whose ideas and findings support our work, and assign authorship to those who make qualifying contributions to a publication. For exceptional discoveries, scientific awards such as the Nobel Prize provide another form of recognition.
+
+![Contributor Role Taxonomy (CRediT) system [@nisocredit].](../assets/figures/if-ai-solves-science/credit-taxonomy.png){#fig-credit-taxonomy fig-alt="Screenshot of the Contributor Role Taxonomy website showing the CRediT heading and navigation" width="100%" fig-align="center"}
+
+However, these forms of credit are not necessarily equivalent. In fact, the scientific community has already developed a more systematic way of describing individual contributions to research. The [Contributor Role Taxonomy (CRediT)](https://credit.niso.org/) [@nisocredit], approved as an ANSI/NISO standard in 2022, identifies 14 distinct roles that individuals may perform during scientific research and publication. These roles include *Conceptualization*, *Methodology*, *Investigation*, *Formal Analysis*, *Software*, *Validation*, *Visualization*, and *Writing*, alongside other activities such as supervision, project administration, and funding acquisition. Rather than treating every contribution as identical, CRediT helps describe the different responsibilities involved in producing scientific knowledge.
+
+Importantly, however, CRediT is not designed to determine authorship. Describing someone's contribution does not automatically mean that they qualify as an author, nor does it establish how much scientific credit they should receive. This distinction becomes particularly interesting when considering AI.
+
+Imagine an AI system that identifies a previously unknown scientific relationship, which researchers subsequently verify experimentally. The system has clearly played a role in the discovery. But does that contribution mean it deserves the same recognition as a human scientist?
+
+Or, perhaps more fundamentally, **is scientific credit simply about making a discovery, or does it also involve understanding and taking responsibility for it?**
+
+## Should AI receive scientific credit?
+
+The scientific community has already begun exploring this question, although different perspectives have emerged.
+
+In an October 2025 *Nature* opinion article, [*Prizes must recognize machine contributions to discovery*](https://doi.org/10.1038/d41586-025-03217-y) [@wang2025prizes], Dashun Wang argued that scientific awards should evolve alongside the increasing involvement of AI in research.
+
+As scientific discoveries increasingly emerge from collaborations between humans and machines, traditional recognition systems may no longer adequately reflect how those discoveries are made. Wang also highlights the often-overlooked contributions of engineers, software developers, and other individuals who create the technologies enabling scientific breakthroughs.
+
+From this perspective, recognizing machine contributions is not necessarily about replacing human scientists. Rather, it is about acknowledging the increasingly complex process behind scientific discoveries.
+
+However, another perspective emphasizes that scientific credit, particularly authorship, involves more than producing valuable results.
+
+In a 2026 article published in *PNAS Nexus*, [*AI and authorship: Norms and uses to preserve human-led science*](https://doi.org/10.1093/pnasnexus/pgag277) [@aiauthorship2026], the authors argued for maintaining human intellectual independence, scientific judgment, and accountability when using AI.
+
+Scientific authors must be capable of explaining their methods, defending their interpretations, and accepting responsibility for the accuracy and integrity of their work. Under current scientific publishing norms, AI systems cannot fulfill these responsibilities in the same way as human researchers.
+
+This raises an interesting distinction: **An AI system may help produce an important scientific result, but does that make it a scientist who can take responsibility for the discovery?**
+
+Perhaps there is another way to approach the problem.
+
+In [*Acknowledging the New Invisible Colleague*](https://doi.org/10.1016/j.joi.2025.101642) [@gorraiz2025colleague], published in the *Journal of Informetrics* in 2025, Juan Gorraiz investigated how AI contributions are represented in scientific publications, including citations, acknowledgments, and attempts to list AI as a coauthor.
+
+The study illustrates that AI recognition does not necessarily require assigning authorship. We could explicitly acknowledge an AI system's role in generating hypotheses, developing methods, or assisting scientific analysis while maintaining human accountability for the final work.
+
+In other words, perhaps we should distinguish between **recognizing a contribution and rewarding its contributor**. But how should we understand this relationship between scientists and AI?
+
+## My perspective: Formula 1 and science
+
+Perhaps we can learn something from Formula 1. Behind the F1 Grand Prix victory there is not only an exceptionally talented driver, but also a competitive car, sophisticated engineering, careful strategy, and an entire team working behind the scenes. Even the greatest driver may struggle to win without a competitive car. On the other hand, an excellent car does not automatically guarantee victory without someone capable of driving it.
+
+![F1 2026 World Champion: Kimi Antonelli.](../assets/figures/if-ai-solves-science/kimi-antonelli.png){#fig-kimi-antonelli fig-alt="Poster collage of Kimi Antonelli in Mercedes racing attire with a trophy and the words World Champion and Youngest-ever champion" width="100%" fig-align="center"}
+
+Interestingly, Formula 1 recognizes both contributions separately through the Drivers' Championship and the Constructors' Championship. Yet, we do not award the Drivers' Championship to the car.
+
+I believe the relationship between scientists and AI could be viewed similarly. AI may become an incredibly powerful scientific tool, capable of assisting researchers in ways previously unimaginable. It may help us formulate hypotheses, design experiments, explore complex scientific problems, and accelerate discoveries.
+
+Without such technology, certain breakthroughs might be significantly more difficult, or perhaps even impossible, to achieve. However, acknowledging the importance of AI does not necessarily mean granting it the same scientific credit as the researchers who develop, operate, understand, and validate its contributions.
+
+Of course, the analogy has its limitations as it is not fully an apple-to-apple example. A racing car does not independently formulate strategies or decide which race to enter. A sufficiently advanced autonomous AI scientist might eventually do something comparable in scientific research.
+
+And perhaps that is precisely where the question becomes more complicated. I believe AI should receive appropriate recognition for its meaningful contributions to scientific discoveries. However, recognition does not necessarily have to take the form of authorship or a Nobel Prize.
+
+Perhaps the future of science will not be defined by competition between scientists and machines, but by how effectively they collaborate. Just as success in Formula 1 depends on both the driver and the technology behind the car, scientific discoveries may increasingly depend on cooperation between researchers and AI.
+
+After all, the prestigious scientific recognitions such as Nobel Prize are not simply a celebration of a correct answer or a groundbreaking discovery. They also recognize the people behind those discoveries: their curiosity in asking questions that others have not considered, their courage to challenge established knowledge, their perseverance through years of uncertainty and failed experiments, and their intellectual responsibility to understand, validate, and defend their findings.
+
+But let us return to Kitano's challenge.
+
+**If, one day, AI can independently formulate a question, design an experiment, make a discovery, and explain its significance better than any human scientist, would we still consider it merely a tool?**
+
+And if that discovery deserves the Nobel Prize, **who should receive it?**
+
+More on this in a future {{< cheac >}} article.
+
+## References {.unnumbered}
+
+::: {#refs}
+:::

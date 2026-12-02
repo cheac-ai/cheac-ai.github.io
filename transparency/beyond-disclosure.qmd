@@ -1,0 +1,103 @@
+---
+title: "Beyond disclosure: How much should we report?"
+author:
+  - name: Ahmad Tirmidzi
+    affiliation: "Prof. Matthias Arenz Group, University of Bern"
+date: 2026-12-02
+description: "How much AI involvement should researchers report, and how can disclosure explain its contribution, influence, and verification?"
+image: ../assets/figures/beyond-disclosure/claude-for-scientists.png
+image-alt: "Screenshot of the Claude Team plan for scientists, headed Putting Claude in the hands of scientists"
+---
+
+![Claude for Scientist Subscription.](../assets/figures/beyond-disclosure/claude-for-scientists.png){fig-alt="Screenshot of the Claude Team plan for scientists, offering discounted access for scientists at academic and nonprofit research institutions" width="100%" fig-align="center"}
+
+On 30 November 2026, *Nature* published an interesting news article titled [*What 580,000 ChatGPT messages reveal about how scientists use AI*](https://www.nature.com/articles/d41586-026-03898-z) [@wild2026chatgpt]. The article discussed a recent study by OpenAI, [*Science at the frontier: How scientists use ChatGPT*](https://cdn.openai.com/pdf/0e4b2466-0be0-4326-8bf7-117d809e14d2/Science%20at%20the%20Frontier.pdf) [@liao2026frontier], examining more than 580,000 scientific messages from 1,819 researchers using ChatGPT for Academic Researchers.
+
+![How scientists are using AI across different aspects [@wild2026chatgpt; @liao2026frontier].](../assets/figures/beyond-disclosure/ai-powered-research.jpeg){#fig-ai-powered-research fig-alt="Bar chart showing the mean share of scientific ChatGPT messages by activity, led by reading and knowledge acquisition and writing and communication" width="100%" fig-align="center"}
+
+The study also provides an interesting picture of how scientists interact with generative AI. Around 27.7% of the average researcher's scientific messages involved reading and acquiring knowledge, while 26.9% concerned scientific writing and communication. Other interactions involved data analysis, programming, and developing research ideas. Perhaps most interestingly, 68% of the researchers in the study had used ChatGPT to explore potential research directions.
+
+Furthermore, a [2026 survey by Oxford University Press](https://corp.oup.com/news/supporting-researchers-to-disclose-ai-use-with-confidence/) [@oup2026disclosure] reported that 46% of surveyed journal authors had not fully disclosed their AI use when preparing their manuscripts.
+
+Quoting from the Nature news, "there is a large gap between how widely AI is used in writing and how rarely that use is acknowledged", says Sebastian Porsdam Mann, an ethicist at the Center for Advanced Studies in Bioscience Innovation Law at the University of Copenhagen.
+
+This raises an interesting question. If AI is becoming involved in how we learn, develop ideas, write code, and analyze results, **are our acknowledgments really telling readers how we use AI in our research?** And perhaps more importantly, **how much should we actually report?**
+
+## What does the scientific community think?
+
+Apparently, we are not the only ones asking these questions. In May 2025, *Nature* published another article, [*Is it OK for AI to write science papers? Nature survey shows researchers are split*](https://doi.org/10.1038/d41586-025-01463-8) [@kwon2025writing], based on a survey of approximately 5,000 researchers.
+
+The findings revealed contrasting attitudes toward AI-assisted scientific writing. Researchers were generally more accepting of AI assistance for editing existing text than for generating substantial manuscript content. Their expectations regarding disclosure also differed depending on how AI was used.
+
+In other words, even among scientists, there is no universal agreement about which forms of AI assistance should be considered acceptable or how they should be reported.
+
+The Oxford University Press survey published in September 2026 highlights another dimension of this problem. Among more than 2,600 researchers surveyed, 74% reported uncertainty about AI disclosure requirements, while 44% were concerned that disclosing AI use could negatively influence how others perceived their work.
+
+These findings suggest that the challenge may not simply be a lack of willingness to disclose AI involvement. Researchers may also be unsure about what is expected, concerned about the consequences of disclosure, or overwhelmed by the additional documentation required. But what should the requirements actually be?
+
+An interesting discussion took place at the 2026 World Conference on Research Integrity in Vancouver, as reported by [Nicola Jones in *Science*](https://doi.org/10.1126/science.z3621tc) [@jones2026disclosure].
+
+![Discussion report from Nicola Jones, "*As researchers aim for universal AI disclosure guidelines, the devil is in the details*" [@jones2026disclosure].](../assets/figures/beyond-disclosure/ai-disclosure-guidelines.png){#fig-ai-disclosure-guidelines fig-alt="Screenshot of Nicola Jones's Science article about the debate over universal AI disclosure guidelines" width="100%" fig-align="center"}
+
+During one session, participants were asked whether researchers should disclose AI-generated ideas even when none of those ideas were eventually included in the final manuscript. The room was divided, with many participants strongly opposing the proposal.
+
+It is an interesting dilemma. To what extent should we report our interaction with AI? Shall we just report all the conversation even we reject all the suggestions? And how we do we quantify the indirect suggestions which influence the direction of the research?
+
+Several scholars have attempted to address such questions.
+
+@resnik2025disclosure proposed distinguishing between *mandatory, optional, and unnecessary* AI disclosure. They argued that mandatory disclosure should primarily concern intentional and substantial AI involvement, particularly when AI generates research content, performs analysis, or directly influences scientific results.
+
+A different but related concern is raised by @earp2026prompts, who challenge proposals requiring researchers to disclose every prompt and output from their interactions with generative AI. They argue that such requirements could introduce unnecessary administrative burdens and discourage researchers from freely exploring ideas, especially if they know that every interaction might eventually be scrutinized.
+
+However, this does not mean that transparency should be limited to a brief acknowledgment.
+
+In a paper titled [*Disclosure is not documentation*](https://doi.org/10.1186/s41073-026-00245-8), @cwik2026documentation proposed a more structured approach. The paper distinguishes between declaring that AI was used and documenting how AI participated in the research workflow. It advocates documentation that is proportional to the role of AI, with greater detail for consequential contributions and appropriate safeguards for confidential information.
+
+Taken together, these perspectives reveal an important tension. On one hand, transparency is necessary for scientific integrity, accountability, and reproducibility. On the other, making disclosure excessively demanding could discourage researchers from reporting their use of AI altogether.
+
+## The dilemma: How do we draw the line? How much transparency is enough?
+
+Let us imagine that you are writing a scientific paper. Throughout your research and education, you might read dozens, perhaps hundreds, of articles and books. Some provide fundamental knowledge, others inspire new ideas, and a few might lead you to reconsider your original hypothesis.
+
+Yet, when publishing your findings, you do not attach every book you have read, every article you have encountered, or every page of notes you have written. Instead, you cite the relevant literature that supports your arguments, acknowledge ideas that originated elsewhere, and document the methods necessary for others to understand and evaluate your research. You do not need to reproduce the entire process of learning that led to your discovery.
+
+Now, why should our interactions with AI be treated differently? I personally find this analogy useful, but there is a catch. Unlike a book or a published scientific article, an AI system is interactive. Its responses depend on the questions we ask, the information we provide, and the context of the conversation. More importantly, AI "arguably" does not merely provide existing information. It can generate suggestions that directly influence how research is conducted.
+
+There are also practical concerns. AI conversations can contain unpublished experimental results, confidential collaboration details, proprietary information, or simply irrelevant exchanges. Sharing complete conversation histories could create risks that have little to do with scientific transparency.
+
+This brings us back to the original dilemma.
+
+***If a simple acknowledgment can be insufficient, but publishing every interaction is unreasonable, what information should we actually provide?***
+
+## My perspective: Transparency should be meaningful, not exhaustive
+
+I believe the purpose of AI disclosure should not be merely to demonstrate that we have acknowledged using a particular tool. More importantly, it should help readers understand how that tool contributed to the scientific work.
+
+For me, this comes down to three questions.
+
+### First, what did AI actually contribute?
+
+Was it used to polish the manuscript, generate code, identify relevant literature, propose experiments, or assist with data interpretation? Simply naming a model from ChatGPT or Claude tells us very little about its contribution.
+
+### Second, how much did AI influence the parts of scientific process?
+
+This is the trickiest part, perhaps we should figure a right portion on how much AI influence the direction of the process as part of transparency, without discrediting the authors who contribute behind it
+
+### Third, how was the AI-assisted work verified?
+
+If AI generates analytical code, was the code tested? If it suggests a scientific interpretation, was that interpretation supported by independent evidence? If it proposes a methodology, did the researchers examine whether the approach was scientifically justified? In my view, understanding this verification process is often more valuable than reading the entire conversation that produced the suggestion.
+
+After all, transparency should not be measured by the length of an acknowledgment or the number of prompts we disclose, but by how clearly we communicate the role AI played in producing our scientific results. And I think that is where the discussion should continue.
+
+As AI becomes increasingly integrated into scientific research, we will likely encounter more situations in which the boundary between assistance and scientific contribution becomes difficult to define. Perhaps the question we should ask ourselves is not simply *how much AI have we used?* But rather, **how much of its involvement does the reader need to know to understand and trust the science we present?**
+
+More on this in a future {{< cheac >}} article.
+
+## AI disclosure
+
+![Declaration of AI assistance in preparing this article.](../assets/figures/beyond-disclosure/ai-disclosure.png){#fig-beyond-ai-disclosure fig-alt="Screenshot of a ChatGPT conversation documenting assistance with brainstorming, article structure, literature, drafting, and revision, with the author retaining responsibility for verification and final content" width="100%" fig-align="center"}
+
+## References {.unnumbered}
+
+::: {#refs}
+:::
