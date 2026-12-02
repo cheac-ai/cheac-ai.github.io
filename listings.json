@@ -31,6 +31,8 @@
     "listing": "/index.html",
     "items": [
       "/guidelines/cheac-dmp.html",
+      "/transparency/beyond-disclosure.html",
+      "/transparency/if-ai-solves-science.html",
       "/practices/git-cheat-sheet.html",
       "/transparency/the-state-of-ai-disclosure.html",
       "/practices/onboarding.html",
@@ -42,6 +44,8 @@
   {
     "listing": "/transparency/index.html",
     "items": [
+      "/transparency/beyond-disclosure.html",
+      "/transparency/if-ai-solves-science.html",
       "/transparency/the-state-of-ai-disclosure.html"
     ]
   }
